@@ -1,4 +1,4 @@
-# majang_tile
+# mahjong_tile
 
 Gutenberg Labo の麻雀牌フォント（GL-MahjongTile）を使って、牌を Web 上に表示するサンプルです。
 
